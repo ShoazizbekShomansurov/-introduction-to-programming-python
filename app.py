@@ -1,4 +1,4 @@
-print("I'm learning Git merge conflicts")
+print("I'm learning Git merge conflicts,yeah")
 name = input('Please enter your name:')
 last_name = input('Please enter your last name:')
 nick = input('Please enter your nickname')
